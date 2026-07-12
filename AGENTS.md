@@ -2,7 +2,7 @@
 audience: claude
 status: stable
 category: tools
-last-updated: 2026-07-10
+last-updated: 2026-07-12
 ---
 
 # AGENTS.md: tool `tools/insta-downloader/`
